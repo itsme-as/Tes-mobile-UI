@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Journal</title>
+    <style>
+        :root{
+            --background:#ffe2e5;
+            --primary:#ee82b5;
+            --sc-background:#fff0f1;
+        }
+    </style>
+</head>
+<body class="font-serif bg-(--background) text-base font-normal margin-0 padding-0 box-border min-h-screen">
+    <!-- Header -->
+    <header class="fixed bg-(--background) justify-between items-center w-full h-20 z-50 flex flex-row gap-10">
+        <div class="flex flex-col gap-1 justify-start items-center mr-28 w-full cursor-pointer" id="hamburger-list">
+            <span class="w-5 h-0.5 bg-black justify-start items-center"></span>
+            <span class="w-5 h-0.5 bg-black justify-start items-center"></span>
+            <span class="w-5 h-0.5 bg-black justify-start items-center"></span>
+        </div>
+        <div class="flex flex-row gap-4 justify-end items-center w-full mx-6">
+            <div class="w-10 h-10 bg-black justify-end items-center"></div>
+            <div class="w-10 h-10 bg-black justify-end items-center cursor-pointer"></div>
+        </div>
+    </header>
+
+
+    <!-- Main -->
+    <main class="flex flex-col gap-8 py-20">
+        <!-- Search Bar -->
+        <section class="flex w-full h-10 justify-center items-center" id="search-bar">
+            <div class="absolute w-8 h-8 right-12 z-20">
+                <svg fill="black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#c8cbd0" d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z"/></svg>
+            </div>
+            <input type="text" placeholder="Search..." class="flex bg-(--sc-background) w-full h-full mx-8 px-5 justify-center items-center rounded-full border-b-1 border-blur-600">
+        </section>
+
+        <section class="w-full h-30 justify-center items-center">
+            <div class="flex flex-col gap-1 bg-(--sc-background) w-5/6 h-full justify-center items-center mx-8 px-5 py-5 rounded-md border-b-1 border-black">
+                <p class="text-sm text-center text-(--primary) font-bold min-h-full items-center justify-center pt-5">Tantangan menulis 3 hari berturut-turut dan dapatkan hadiahnya!</p>
+                <div class="flex flex-row gap-6 justify-center items-center w-2/3 h-full z-25 pb-5 text-white">
+                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full">1</div>
+                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full">2</div>
+                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full">=</div>
+                </div>
+                <span class="absolute w-1/3 h-1.5 bg-(--primary) mt-16 z-10"></span>
+            </div>
+        </section>
+    </main>
+
+
+     <!-- Footer -->
+    <footer class="fixed bottom-0  justify-center items-center w-full h-30 z-50 flex flex-row gap-18">
+        <div class="h-15 w-15 flex items-center justify-center">
+            <a class="h-full w-full bg-(--primary) flex justify-center items-center rounded-full cursor-pointer">
+                <svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#ffffff" d="M224 64C206.3 64 192 78.3 192 96L192 128L160 128C124.7 128 96 156.7 96 192L96 240L544 240L544 192C544 156.7 515.3 128 480 128L448 128L448 96C448 78.3 433.7 64 416 64C398.3 64 384 78.3 384 96L384 128L256 128L256 96C256 78.3 241.7 64 224 64zM96 288L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 288L96 288z"/></svg>
+            </a>
+        </div>
+        <div class="h-20 w-20 flex items-center justify-center">
+            <a href="template.html" class="bg-(--primary) h-full w-full items-center justify-center text-white rounded-full cursor-pointer font-extrabold text-xl">
+                <span class="bg-white h-2 w-10 flex mt-9 ml-5 justify-center items-center "></span>
+                <span class="bg-white h-10 w-2 flex -mt-6 ml-9 justify-center items-center "></span>
+            </a>
+        </div>
+        <div class="h-15 w-15 flex items-center justify-center">
+            <img src="assets/profile.webp" alt="Profile" class="w-full h-full rounded-full cursor-pointer">
+        </div>
+    </footer>
+</body>
+</html>

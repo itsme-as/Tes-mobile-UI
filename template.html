@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Journal</title>
+    <style>
+        :root{
+            --background:#ffe2e5;
+            --primary:#ee82b5;
+            --sc-background:#fff0f1;
+        }
+    </style>
+</head>
+<body class="font-serif bg-(--background) text-base font-normal margin-0 padding-0 box-border min-h-screen">
+    <!-- Header -->
+    <header class="fixed bg-(--background) justify-start items-center w-full h-20 z-50 flex flex-row gap-10">
+        <div class="flex flex-col gap-1 justify-center items-center w-7 h-7 mx-3 cursor-pointer">
+            <a href="index.html" class="w-7 h-7 items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#000000" d="M73.4 297.4C60.9 309.9 60.9 330.2 73.4 342.7L233.4 502.7C245.9 515.2 266.2 515.2 278.7 502.7C291.2 490.2 291.2 469.9 278.7 457.4L173.3 352L544 352C561.7 352 576 337.7 576 320C576 302.3 561.7 288 544 288L173.3 288L278.7 182.6C291.2 170.1 291.2 149.8 278.7 137.3C266.2 124.8 245.9 124.8 233.4 137.3L73.4 297.3z"/></svg>
+            </a>
+        </div>
+        
+    </header>
+
+
+    <!-- Main -->
+    <main class="flex flex-col gap-6 py-20">
+        <!-- Choice Template -->
+        <section class="flex flex-row gap-2 px-6 w-full h-10 justify-center items-center">
+            <div class="w-full h-full px-2 bg-(--sc-background) items-center justify-center rounded-lg">
+                <p class="w-full h-full text-xs text-center items-center justify-center content-center">Buat Template Anda<span class="ml-1 px-1 content-center bg-(--primary) rounded-full">+</span></p>
+            </div>
+            <div class="w-full h-full px-2 bg-(--sc-background) items-center justify-center rounded-lg">
+                <p class="w-full h-full text-xs text-center items-center justify-center content-center">Tidak Pakai Template<span class="ml-1 px-1 content-center bg-(--primary) rounded-full">+</span></p>
+            </div>
+        </section>
+
+        <section class="flex flex-col gap-2 px-6 w-full min-h-80 justify-start items-center">
+            <a href="bersyukur.html" class="flex flex-row w-full min-h-30 px-2 bg-(--sc-background) items-center justify-center content-center rounded-lg">
+                <div class="flex flex-col w-3/4 h-full pl-3 justify-center items-start">
+                    <h1 class="w-full h-full text-base font-bold text-left items-center justify-center content-center">Hari Bersyukur</h1>
+                    <p class="w-full h-full text-sm text-left items-center justify-center content-center">Ekspresikan rasa bersyukur-mu dengan menuliskannya disini!</p>
+                </div>
+                <img src="assets/profile.webp" alt="image-1" class="w-20 h-20 rounded-full mx-2"/>
+            </a>
+            <div class="flex flex-row w-full min-h-30 px-2 bg-(--sc-background) items-center justify-center content-center rounded-lg">
+                <div class="flex flex-col w-3/4 h-full pl-3 justify-center items-start">
+                    <h1 class="w-full h-full text-base font-bold text-left items-center justify-center content-center">Hari Bahagiamu</h1>
+                    <p class="w-full h-full text-sm text-left items-center justify-center content-center">Apapun itu kenang selalu dan warnai hari-mu!</p>
+                </div>
+                <img src="assets/profile.webp" alt="image-1" class="w-20 h-20 rounded-full mx-2"/>
+            </div>
+            <div class="flex flex-row w-full min-h-30 px-2 bg-(--sc-background) items-center justify-center content-center rounded-lg">
+                <div class="flex flex-col w-3/4 h-full pl-3 justify-center items-start">
+                    <h1 class="w-full h-full text-base font-bold text-left items-center justify-center content-center">Love Love Love</h1>
+                    <p class="w-full h-full text-sm text-left items-center justify-center content-center">Abadikan moment manismu di setiap tulisan, dengan penuh CINTA!!</p>
+                </div>
+                <img src="assets/profile.webp" alt="image-1" class="w-20 h-20 rounded-full mx-2"/>
+            </div>
+            <div class="flex flex-row w-full min-h-30 px-2 bg-(--sc-background) items-center justify-center content-center rounded-lg">
+                <div class="flex flex-col w-3/4 h-full pl-3 justify-center items-start">
+                    <h1 class="w-full h-full text-base font-bold text-left items-center justify-center content-center">Bad Day</h1>
+                    <p class="w-full h-full text-sm text-left items-center justify-center content-center">Apapun yang kamu rasakan, sedih, kecewa, dan terluka, Tulis saja!</p>
+                </div>
+                <img src="assets/profile.webp" alt="image-1" class="w-20 h-20 rounded-full mx-2"/>
+            </div>
+            
+        </section>
+    </main>
+</body>
+</html>
