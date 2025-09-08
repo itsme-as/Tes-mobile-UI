@@ -16,10 +16,10 @@
 <body class="font-serif bg-(--background) text-base font-normal margin-0 padding-0 box-border min-h-screen">
     <!-- Header -->
     <header class="fixed bg-(--background) justify-between items-center w-full h-20 z-50 flex flex-row gap-10">
-        <div class="flex flex-col gap-1 justify-start items-center mr-28 w-full cursor-pointer" id="hamburger-list">
-            <span class="w-5 h-0.5 bg-black justify-start items-center"></span>
-            <span class="w-5 h-0.5 bg-black justify-start items-center"></span>
-            <span class="w-5 h-0.5 bg-black justify-start items-center"></span>
+        <div class="flex flex-col gap-1 justify-start items-center ml-5 mr-28 w-fit cursor-pointer" id="hamburger-list">
+            <span class="w-6 h-0.75 bg-black justify-start items-center"></span>
+            <span class="w-6 h-0.75 bg-black justify-start items-center"></span>
+            <span class="w-6 h-0.75 bg-black justify-start items-center"></span>
         </div>
         <div class="flex flex-row gap-4 justify-end items-center w-full mx-6">
             <div class="w-10 h-10 bg-black justify-end items-center"></div>
@@ -42,9 +42,9 @@
             <div class="flex flex-col gap-1 bg-(--sc-background) w-5/6 h-full justify-center items-center mx-8 px-5 py-5 rounded-md border-b-1 border-black">
                 <p class="text-sm text-center text-(--primary) font-bold min-h-full items-center justify-center pt-5">Tantangan menulis 3 hari berturut-turut dan dapatkan hadiahnya!</p>
                 <div class="flex flex-row gap-6 justify-center items-center w-2/3 h-full z-25 pb-5 text-white">
-                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full">1</div>
-                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full">2</div>
-                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full">=</div>
+                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full content-center">1</div>
+                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full content-center">2</div>
+                    <div class="bg-(--primary) w-8 h-8 justify-center items-center text-center rounded-full content-center">=</div>
                 </div>
                 <span class="absolute w-1/3 h-1.5 bg-(--primary) mt-16 z-10"></span>
             </div>
@@ -69,5 +69,18 @@
             <img src="assets/profile.webp" alt="Profile" class="w-full h-full rounded-full cursor-pointer">
         </div>
     </footer>
+<script>
+// Terapkan theme custom jika ada di localStorage (agar konsisten di halaman lain)
+window.addEventListener('DOMContentLoaded', function() {
+    const p = localStorage.getItem('theme-primary');
+    const b = localStorage.getItem('theme-background');
+    const sc = localStorage.getItem('theme-sc-background');
+    if (p && b && sc) {
+        document.documentElement.style.setProperty('--primary', p);
+        document.documentElement.style.setProperty('--background', b);
+        document.documentElement.style.setProperty('--sc-background', sc);
+    }
+});
+</script>
 </body>
 </html>

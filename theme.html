@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Journal</title>
+    <style>
+        :root{
+            --background:#ffe2e5;
+            --primary:#ee82b5;
+            --sc-background:#fff0f1;
+        }
+    </style>
+</head>
+<body class="font-serif bg-(--background) text-base font-normal margin-0 padding-0 box-border min-h-screen">
+    <!-- Header -->
+    <header class="fixed bg-(--background) justify-start items-center w-full h-20 z-50 flex flex-row gap-10">
+        <div class="flex flex-col gap-1 justify-center items-center w-7 h-7 mx-3 cursor-pointer">
+            <a href="bersyukur.html" class="w-7 h-7 items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#000000" d="M73.4 297.4C60.9 309.9 60.9 330.2 73.4 342.7L233.4 502.7C245.9 515.2 266.2 515.2 278.7 502.7C291.2 490.2 291.2 469.9 278.7 457.4L173.3 352L544 352C561.7 352 576 337.7 576 320C576 302.3 561.7 288 544 288L173.3 288L278.7 182.6C291.2 170.1 291.2 149.8 278.7 137.3C266.2 124.8 245.9 124.8 233.4 137.3L73.4 297.3z"/></svg>
+            </a>
+        </div>
+        
+    </header>
+
+
+    <!-- Main -->
+    <main class="flex flex-col gap-6 py-20">
+        <!-- Choice Template -->
+        <section class="flex flex-row gap-2 px-6 w-full h-10 justify-center items-center">
+            <div class="w-full h-full px-2 bg-(--primary) items-center justify-center rounded-lg">
+                <p class="w-full h-full text-sm text-white text-center items-center justify-center content-center">KOSTUMISASI JURNALMU</p>
+            </div>
+        </section>
+
+        <section class="flex flex-col gap-2 px-6 w-full min-h-80 justify-start items-center">
+            <p class="w-full text-start">Pilih warna</p>
+            <div class="flex flex-row gap-5 w-full h-36 items-center justify-center content-center rounded-lg">
+                <div id="grey-theme" class="flex flex-col bg-[#f4e4ff] w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div id="yellow-theme" class="flex flex-col bg-[#faffc7] w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div class="flex flex-col bg-[#e1f4fd] w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+            </div>
+            <div class="flex flex-row gap-5 w-full h-36 items-center justify-center content-center rounded-lg">
+                <div class="flex flex-col bg-[#e9ff70] w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div class="flex flex-col bg-[#83d9f6] w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div id="basic-theme" class="flex flex-col bg-[#ffe2e5] w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+            </div>      
+        </section>
+
+        <section class="flex flex-col gap-2 px-6 w-full min-h-80 justify-start items-center">
+            <p class="w-full text-start">Pilih Ilustrasi</p>
+            <div class="flex flex-row gap-5 w-full h-36 items-center justify-center content-center rounded-lg">
+                <div class="flex flex-col bg-black w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div class="flex flex-col bg-black w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div class="flex flex-col bg-black w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+            </div>
+            <div class="flex flex-row gap-5 w-full h-36 items-center justify-center content-center rounded-lg">
+                <div class="flex flex-col bg-black w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div class="flex flex-col bg-black w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+                <div class="flex flex-col bg-black w-1/3 h-full justify-center items-center rounded-lg">    
+                </div>
+            </div>       
+        </section>
+    </main>
+<script>
+document.getElementById('grey-theme').addEventListener('click', function() {
+    // Ubah CSS variable di :root
+    document.documentElement.style.setProperty('--primary', '#c86fff');
+    document.documentElement.style.setProperty('--background', '#f4e4ff');
+    document.documentElement.style.setProperty('--sc-background', '#fbf3ff');
+    // Simpan ke localStorage agar persist saat reload halaman berikutnya
+    localStorage.setItem('theme-primary', '#c86fff');
+    localStorage.setItem('theme-background', '#f4e4ff');
+    localStorage.setItem('theme-sc-background', '#fbf3ff');
+    // Redirect ke bersyukur.html
+    window.location.href = 'bersyukur.html';
+});
+document.getElementById('yellow-theme').addEventListener('click', function() {
+    // Ubah CSS variable di :root
+    document.documentElement.style.setProperty('--primary', '#fdee34');
+    document.documentElement.style.setProperty('--background', '#faffc7');
+    document.documentElement.style.setProperty('--sc-background', '#fbffd6');
+    // Simpan ke localStorage agar persist saat reload halaman berikutnya
+    localStorage.setItem('theme-primary', '#fdee34');
+    localStorage.setItem('theme-background', '#faffc7');
+    localStorage.setItem('theme-sc-background', '#fbffd6');
+    // Redirect ke bersyukur.html
+    window.location.href = 'bersyukur.html';
+});
+document.getElementById('basic-theme').addEventListener('click', function() {
+    // Ubah CSS variable di :root
+    document.documentElement.style.setProperty('--primary', '#ee82b5');
+    document.documentElement.style.setProperty('--background', '#ffe2e5');
+    document.documentElement.style.setProperty('--sc-background', '#fff0f1');
+    // Simpan ke localStorage agar persist saat reload halaman berikutnya
+    localStorage.setItem('theme-primary', '#ee82b5');
+    localStorage.setItem('theme-background', '#ffe2e5');
+    localStorage.setItem('theme-sc-background', '#fff0f1');
+    // Redirect ke bersyukur.html
+    window.location.href = 'bersyukur.html';
+});
+
+// Terapkan theme custom jika ada di localStorage (agar konsisten di halaman lain)
+window.addEventListener('DOMContentLoaded', function() {
+    const p = localStorage.getItem('theme-primary');
+    const b = localStorage.getItem('theme-background');
+    const sc = localStorage.getItem('theme-sc-background');
+    if (p && b && sc) {
+        document.documentElement.style.setProperty('--primary', p);
+        document.documentElement.style.setProperty('--background', b);
+        document.documentElement.style.setProperty('--sc-background', sc);
+    }
+});
+</script>
+</body>
+</html>

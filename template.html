@@ -69,5 +69,18 @@
             
         </section>
     </main>
+<script>
+// Terapkan theme custom jika ada di localStorage (agar konsisten di halaman lain)
+window.addEventListener('DOMContentLoaded', function() {
+    const p = localStorage.getItem('theme-primary');
+    const b = localStorage.getItem('theme-background');
+    const sc = localStorage.getItem('theme-sc-background');
+    if (p && b && sc) {
+        document.documentElement.style.setProperty('--primary', p);
+        document.documentElement.style.setProperty('--background', b);
+        document.documentElement.style.setProperty('--sc-background', sc);
+    }
+});
+</script>
 </body>
 </html>
